@@ -7,7 +7,7 @@ name = "Grist"
 description.en = "Modern relational spreadsheet"
 description.fr = "Feuille de calcul relationnelle moderne"
 
-version = "1.7.22~ynh1"
+version = "1.7.23~ynh1"
 
 maintainers = ["fflorent"]
 
@@ -55,8 +55,8 @@ ram.runtime = "150M"
 
     [resources.sources]
     [resources.sources.main]
-    url = "https://github.com/gristlabs/grist-core/archive/refs/tags/v1.7.22.tar.gz"
-    sha256 = "739f8da0cc4285a765a34e6f5ae8de2050c34710d09ecae3f101168c6b1534d5"
+    url = "https://github.com/gristlabs/grist-core/archive/refs/tags/v1.7.23.tar.gz"
+    sha256 = "67203c438e1a36a140ec0409d1a9c6bfe62227e3756d4f72083dd6126ae6b7b4"
 
     autoupdate.strategy = "latest_github_release"
 
